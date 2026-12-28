@@ -1,3 +1,12 @@
+## Cara Menjalankan Lokal
+```bash
+pnpm install
+cp .env.example .env
+node setup-db.mjs
+pnpm dev
+```
+Isi `LF_ADMIN_EMAILS` di `.env`, lalu buka http://localhost:8080
+
 # My App
 
 An app built with [Builder.io](https://www.builder.io) on the
